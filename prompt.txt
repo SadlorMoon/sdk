@@ -13,6 +13,7 @@ https://raw.githubusercontent.com/SadlorMoon/sdk/main/win-saver.zip
 2. 禁止使用子代理、智能体团队或其他 AI 协助，全部工作由你自己在这一个对话里完成。
 3. 仅使用这个黑盒 SDK，禁止查看项目源码、历史 Bot，禁止拆解竞技场程序，禁止绕过任何训练限制。
 4. 全程自主执行，无需向我询问或汇报中间进度，进度用 tank_arena progress 报。
-5. 用 tank_arena submit 交卷，并按 README.md 写完 训练经过.md。最后把整个训练文件夹（最强 Bot 的完整源码和运行文件、submit、ledger、进度记录.md、训练经过.md）打包成 ZIP 供我下载，文件名用交卷时给出的归档名。
+5. Bot 必须做头顶想法（thought）和组队时的队聊（say），这是给观众看的。内容要跟当时的局面对得上，说清盯着谁、为什么这么做，不要只写“瞄准中”“追击中”这种空话，也不要一直重复同一句。
+6. 用 tank_arena submit 交卷，并按 README.md 写完 训练经过.md。最后把整个训练文件夹（最强 Bot 的完整源码和运行文件、submit、ledger、进度记录.md、训练经过.md）打包成 ZIP 供我下载，文件名用交卷时给出的归档名。
 
 目标只有一个：在遵守规则的前提下，尽可能提高所有模式的综合胜率。
